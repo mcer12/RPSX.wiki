@@ -1,4 +1,4 @@
-While integrated antenna works just fine on CM4, it wasn't good enough for Steam Link. I found using external antenna to improve response quite a bit, to be specific it's the one below:
+While integrated antenna works just fine on CM4, it wasn't good enough for Steam Link. I found using external antenna to improve response quite a bit, to be specific it's the one below:  
 https://www.lcsc.com/product-detail/C454912.html  
 
 Note that you need to edit boot config to enable external antenna:  
