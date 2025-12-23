@@ -6,3 +6,5 @@ If you want to actually make the connectors work, I suggest to use Pro Micro (3.
 Since the footprint is different, you will need to meticulously solder wires according to sketch mapping. You can remap it to your desire, just make sure to wire it accordingly. You will also have to wire the USB D+ and D- lines, see image below on example how I've tapped into those. As for attaching the Pro Micro, I just used M3 double sided tape.
 
 ![alt text](https://raw.githubusercontent.com/mcer12/RPSX/refs/heads/main/Images/pro_micro.jpg)
+
+If you really wanted to flex and earn some street cred, you can design a custom Atmega32u4 board with the triangular shape. Or just add Atmega32u4 circuit directly to the main board and issue a pull request.
